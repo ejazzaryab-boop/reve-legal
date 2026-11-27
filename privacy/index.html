@@ -74,14 +74,14 @@
   <div class="wrap">
     <div class="brand">Revé</div>
     <h1>Privacy Policy</h1>
-<p><strong>Last updated: October 20, 2026</strong></p>
+<p><strong>Last updated: November 27, 2026</strong></p>
 <p>This Privacy Policy explains how <strong>Trendset LLC</strong> ("Revé," "we," "us," or "our") collects, uses, and protects your information when you use the Revé mobile application (the "App").</p>
 <p>Revé is a personal tracking app that lets you log compound and peptide protocols and tag them to your menstrual cycle so you can see your own patterns over time. Because the App handles sensitive health information, we've tried to keep this policy clear and specific. If anything here is unclear, contact us at <strong>zareef@usereve.com</strong>.</p>
 <hr />
 <h2>1. Who we are</h2>
 <p>The App is operated by Trendset LLC, a limited liability company organized in New York, USA. You can reach us with any privacy question at <strong>zareef@usereve.com</strong>.</p>
 <h2>2. Information we collect</h2>
-<p>We only collect information needed to run the App and provide its features. Specifically:</p>
+<p>We only collect information needed to run the App and provide its features and, if you allow tracking, to measure our ads. Specifically:</p>
 <p><strong>Account information.</strong> When you create an account, we collect your email address and name, and information from the sign-in method you choose (Sign in with Apple or Google). We use Apple and Google only to verify who you are; we do not receive your Apple or Google password.</p>
 <p><strong>Cycle information.</strong> The period start dates you enter, and the cycle phases the App calculates from them.</p>
 <p><strong>Protocol and dose logs.</strong> The compounds and protocols you choose to track, the doses you log, and the timing of those doses.</p>
@@ -89,8 +89,8 @@
 <p><strong>Measurements.</strong> Body measurements you enter, such as weight over time.</p>
 <p><strong>Progress photos.</strong> Any photos you choose to upload. These are stored privately and are only accessible to your account.</p>
 <p><strong>Health data (HealthKit).</strong> If you grant permission, the App can read certain health data from Apple Health to save you from re-entering it. Access is read-only. We never write to Apple Health, and we do not receive your data from Apple Health unless you grant permission. You can revoke this permission at any time in the iOS Settings app.</p>
-<p><strong>Basic technical information.</strong> Standard information needed to operate a mobile app and diagnose problems, such as app version and general device type.</p>
-<p>We do <strong>not</strong> collect your precise location, and we do not use tracking technologies to follow you across other apps or websites.</p>
+<p><strong>Basic technical information.</strong> Standard information needed to operate a mobile app and diagnose problems, such as app version and general device type. If you allow tracking, this also includes your device's advertising identifier and the other information described in Ads and measurement.</p>
+<p>We do <strong>not</strong> collect your precise location. Revé only tracks you, as Apple defines tracking, if you tap Allow when Apple asks whether Revé can track you. See Ads and measurement.</p>
 <h2>3. How we use your information</h2>
 <p>We use the information above only to:</p>
 <ul>
@@ -99,46 +99,66 @@
 <li>Maintain your account, sync your data across your sessions, and keep your data secure.</li>
 <li>Respond to your support requests.</li>
 <li>Credit and pay creators who referred you.</li>
+<li>Measure which of our ads bring people to Revé, if you allow tracking.</li>
 <li>Meet legal obligations.</li>
 </ul>
 <p>We may email you about your account, updates, and offers. You can opt out anytime.</p>
-<p>We do <strong>not</strong> sell your personal information. We do <strong>not</strong> share it with advertisers, data brokers, or for any advertising or marketing profiling.</p>
+<p>We do <strong>not</strong> sell your personal information, and we do <strong>not</strong> share it with data brokers. If you allow tracking, we share the limited information described in Ads and measurement with Meta to measure and improve our ads. We never share your health information for advertising.</p>
 <h2>4. How your information is shared</h2>
-<p>We share information only with the service providers that make the App work, and only to the extent needed to provide the service:</p>
+<p>We share information with the service providers that make the App work, only to the extent needed to provide the service, and, if you allow tracking, with Meta as described in Ads and measurement:</p>
 <ul>
 <li><strong>Supabase</strong> — our backend provider, which hosts your account, your logged data, and your uploaded photos on our behalf.</li>
-<li><strong>RevenueCat</strong> - our subscription management provider, which receives your account identifier, your email address, your subscription status, and, if you entered one, the creator code that referred you and the date it was saved.</li>
+<li><strong>RevenueCat</strong> - our subscription management provider, which receives your account identifier, your subscription status, and, if you entered one, the creator code that referred you and the date it was saved. If you allow tracking, RevenueCat also receives your device's advertising identifier and the device information described in Ads and measurement, and sends your subscription events to Meta. Versions of the App before 1.0.6 also sent RevenueCat your email address; the current version removes it the next time you open the App while signed in.</li>
 <li><strong>Apple and Google</strong> — used only for sign-in verification.</li>
 <li><strong>Apple App Store</strong> — if you purchase a subscription, payment is processed by Apple. We do not receive or store your payment card details.</li>
+<li><strong>Meta Platforms</strong> - only if you allow tracking, as described in Ads and measurement.</li>
 </ul>
 <p>We may also disclose information if required by law, or to protect the rights, safety, and security of our users or the App. If ownership of the App changes, your information may transfer as part of that change, subject to this policy.</p>
-<h2>5. Data retention and deletion</h2>
+<h2>5. Ads and measurement</h2>
+<p>We advertise Revé on Facebook and Instagram, which are run by Meta Platforms. To learn which of our ads work, Revé asks for your permission through Apple's tracking prompt.</p>
+<p>If you tap Allow, Revé shares the following with Meta:</p>
+<ul>
+<li>Your device's advertising identifier, and an identifier that Meta's software creates on your device.</li>
+<li>Your IP address and basic device details: model, iOS version, app version, language, time zone and screen size.</li>
+<li>When you open the App and how long you use it, and the fact that you created an account, finished setup, started checkout or saved your first entry. Meta learns only that one of these happened, never what you entered.</li>
+</ul>
+<p>RevenueCat, our subscription management provider, also sends Meta your subscription events: when a free trial starts, when it becomes a paid subscription, and when a subscription starts or renews, with the price, the plan and the transaction ID. These events include your advertising identifier, the identifiers described above, your IP address, and a hashed version of your Revé account ID. Hashing turns your account ID into a fixed code. It is not anonymous, because the same account always produces the same code. Meta handles the information it receives under its own privacy policy.</p>
+<p>If you tap Ask App Not to Track, Revé shares none of this with Meta. If you turn tracking off later, Revé stops right away, and RevenueCat stops sending your subscription events to Meta after you next open the App. If you use Revé on more than one iPhone with the same account, RevenueCat follows the tracking choice most recently reported by any of them.</p>
+<p>Two things can happen without your permission. Apple doesn't treat either one as tracking:</p>
+<ul>
+<li>Apple may tell an ad network that an install came from one of its ads, without any information that identifies you or your device.</li>
+<li>If you found Revé through an Apple Ads ad in the App Store, Apple may tell RevenueCat which campaign it was.</li>
+</ul>
+<p>We never share your cycle, period or phase information, the peptides, compounds or supplements you track, your doses, journal entries, photos, weight or measurements, your onboarding answers, your Apple Health data, your name, your email address or your creator code with Meta or any other ad company. One exception: if you also use Revé on an iPhone that still runs version 1.0.5 or earlier and you allowed tracking, RevenueCat may include a hashed copy of your email address in the events it sends Meta. Updating Revé on all your devices prevents this.</p>
+<p>You can change your choice at any time in your iPhone's Settings, under Privacy &amp; Security, then Tracking.</p>
+<h2>6. Data retention and deletion</h2>
 <p>We keep your information for as long as your account is active.</p>
 <p>You can delete your account at any time from within the App (in the Account section of Settings). <strong>Account deletion is permanent and immediate.</strong> If you entered a creator code, we keep a minimal referral record after deletion, as described in Creator codes and referrals. When you delete your account, we delete your profile, cycle data, protocol and dose logs, journal entries, measurements, and progress photos, and we remove your account itself. There is no recovery period, and deleted data cannot be restored.</p>
 <p>You can also export a copy of your data from within the App before deleting.</p>
-<h2>6. Creator codes and referrals</h2>
+<h2>7. Creator codes and referrals</h2>
 <p>If you enter a creator code during setup, we save the code, the creator it belongs to, and the date you entered it. We use this only to credit and pay the creator who referred you, and to show you the free month offer. We also share the creator code and the date it was saved with RevenueCat, our subscription management provider, so your subscription payments can be matched to that creator.</p>
 <p>We also record when you reach the subscription screen during setup and, if you saved a creator code, when you tap to claim your free month. We use these to understand how setup is working and to match free months to creators.</p>
 <p>If you delete your account, we delete your profile and logged data as described in this policy, but we keep a minimal referral record that is no longer connected to your Revé account. It contains only the creator, the creator code, the relevant dates, and the identifier our subscription provider uses for your subscription. It does not include your name, email, or any health information. We keep it only as long as needed to match subscription payments and refunds to the creator, and for our accounting records.</p>
-<h2>7. Security</h2>
+<h2>8. Security</h2>
 <p>We use industry-standard measures to protect your information, including encrypted connections and access controls on our backend. Your uploaded photos are stored privately and are accessible only to your account. No system is perfectly secure, but we work to protect your information and to limit who and what can access it.</p>
-<h2>8. Your rights and choices</h2>
+<h2>9. Your rights and choices</h2>
 <p>You can:</p>
 <ul>
 <li><strong>Access and export</strong> your data from within the App.</li>
 <li><strong>Delete</strong> your account and all associated data from within the App, except the minimal referral record described in Creator codes and referrals.</li>
 <li><strong>Control HealthKit access</strong> at any time in iOS Settings.</li>
+<li><strong>Change your tracking choice</strong> at any time in iOS Settings, under Privacy &amp; Security, then Tracking.</li>
 </ul>
 <p>Depending on where you live, you may have additional rights over your personal data (such as the right to access, correct, or delete it). To exercise any such right, contact us at <strong>zareef@usereve.com</strong>.</p>
-<h2>9. Sensitive health information</h2>
-<p>Revé handles information about menstrual cycles and personal health, which is sensitive. We treat it that way. We do not sell it, we do not use it for advertising, and we do not share it with third parties except the service providers described above that are necessary to operate the App. You remain in control and can delete this data at any time.</p>
-<h2>10. Children</h2>
+<h2>10. Sensitive health information</h2>
+<p>Revé handles information about menstrual cycles and personal health, which is sensitive. We treat it that way. We do not sell it, we do not use it for advertising, and we do not share it with third parties except the service providers described above that are necessary to operate the App. We never share it with Meta or any other ad company. You remain in control and can delete this data at any time.</p>
+<h2>11. Children</h2>
 <p>Revé is intended for adults and is not directed to anyone under 18. We do not knowingly collect information from anyone under 18. If you believe a minor has provided us information, contact us and we will delete it.</p>
-<h2>11. Where your data is processed</h2>
+<h2>12. Where your data is processed</h2>
 <p>Your data may be processed and stored on servers operated by our service providers, which may be located outside your country of residence. By using the App, you understand that your information may be processed in those locations.</p>
-<h2>12. Changes to this policy</h2>
+<h2>13. Changes to this policy</h2>
 <p>We may update this Privacy Policy from time to time. If we make material changes, we will update the "Last updated" date above and, where appropriate, notify you in the App. Your continued use of the App after changes take effect means you accept the updated policy.</p>
-<h2>13. Contact us</h2>
+<h2>14. Contact us</h2>
 <p>If you have any questions about this Privacy Policy or your data, contact us at:</p>
 <p><strong>Trendset LLC</strong>
 <strong>zareef@usereve.com</strong></p>
